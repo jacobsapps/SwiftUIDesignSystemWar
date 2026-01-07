@@ -1,0 +1,416 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1611DB4B2A07F0DF00CB0147 /* DesignSystemWarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB4A2A07F0DF00CB0147 /* DesignSystemWarApp.swift */; };
+		1611DB4D2A07F0DF00CB0147 /* DisclosureLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB4C2A07F0DF00CB0147 /* DisclosureLibrary.swift */; };
+		1611DB4F2A07F0E000CB0147 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1611DB4E2A07F0E000CB0147 /* Assets.xcassets */; };
+		1611DB522A07F0E000CB0147 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1611DB512A07F0E000CB0147 /* Preview Assets.xcassets */; };
+		1611DB592A07F30800CB0147 /* DisclosureButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB582A07F30800CB0147 /* DisclosureButton.swift */; };
+		1611DB5B2A07F62800CB0147 /* AppIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB5A2A07F62800CB0147 /* AppIcon.swift */; };
+		1611DB7C2B1A000100CB0147 /* ButtonTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB7D2B1A000100CB0147 /* ButtonTokens.swift */; };
+		1611DB8A2B1A200100CB0147 /* ButtonViewStyling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB8B2B1A200100CB0147 /* ButtonViewStyling.swift */; };
+		1611DB8C2B1A200100CB0147 /* ButtonIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB8D2B1A200100CB0147 /* ButtonIconView.swift */; };
+		1611DB8E2B1A200100CB0147 /* CompositionLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB8F2B1A200100CB0147 /* CompositionLibrary.swift */; };
+		1611DB902B1A200100CB0147 /* CompositionFilledButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */; };
+		1611DBA32B1A300100CB0147 /* CompositionBorderedButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */; };
+		1611DBA52B1A300100CB0147 /* CompositionTextButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */; };
+		1611DBA72B1A300100CB0147 /* CompositionButtonContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA82B1A300100CB0147 /* CompositionButtonContent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1611DB472A07F0DF00CB0147 /* DesignSystemWar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesignSystemWar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1611DB4A2A07F0DF00CB0147 /* DesignSystemWarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystemWarApp.swift; sourceTree = "<group>"; };
+		1611DB4C2A07F0DF00CB0147 /* DisclosureLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisclosureLibrary.swift; sourceTree = "<group>"; };
+		1611DB4E2A07F0E000CB0147 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1611DB512A07F0E000CB0147 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		1611DB582A07F30800CB0147 /* DisclosureButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisclosureButton.swift; sourceTree = "<group>"; };
+		1611DB5A2A07F62800CB0147 /* AppIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIcon.swift; sourceTree = "<group>"; };
+		1611DB7D2B1A000100CB0147 /* ButtonTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonTokens.swift; sourceTree = "<group>"; };
+		1611DB8B2B1A200100CB0147 /* ButtonViewStyling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonViewStyling.swift; sourceTree = "<group>"; };
+		1611DB8D2B1A200100CB0147 /* ButtonIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonIconView.swift; sourceTree = "<group>"; };
+		1611DB8F2B1A200100CB0147 /* CompositionLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionLibrary.swift; sourceTree = "<group>"; };
+		1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionFilledButtonStyle.swift; sourceTree = "<group>"; };
+		1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionBorderedButtonStyle.swift; sourceTree = "<group>"; };
+		1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionTextButtonStyle.swift; sourceTree = "<group>"; };
+		1611DBA82B1A300100CB0147 /* CompositionButtonContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionButtonContent.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1611DB442A07F0DF00CB0147 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1611DB3E2A07F0DF00CB0147 = {
+			isa = PBXGroup;
+			children = (
+				1611DB492A07F0DF00CB0147 /* DesignSystemWar */,
+				1611DB482A07F0DF00CB0147 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1611DB482A07F0DF00CB0147 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1611DB472A07F0DF00CB0147 /* DesignSystemWar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1611DB492A07F0DF00CB0147 /* DesignSystemWar */ = {
+			isa = PBXGroup;
+			children = (
+				1611DB4A2A07F0DF00CB0147 /* DesignSystemWarApp.swift */,
+				1611DB922B1A200100CB0147 /* Disclosure */,
+				1611DB932B1A200100CB0147 /* Composition */,
+				1611DB7E2B1A000100CB0147 /* DesignTokens */,
+				1611DB4E2A07F0E000CB0147 /* Assets.xcassets */,
+				1611DB502A07F0E000CB0147 /* Preview Content */,
+			);
+			path = DesignSystemWar;
+			sourceTree = "<group>";
+		};
+		1611DB502A07F0E000CB0147 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				1611DB512A07F0E000CB0147 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		1611DB7E2B1A000100CB0147 /* DesignTokens */ = {
+			isa = PBXGroup;
+			children = (
+				1611DB7D2B1A000100CB0147 /* ButtonTokens.swift */,
+				1611DB8B2B1A200100CB0147 /* ButtonViewStyling.swift */,
+				1611DB8D2B1A200100CB0147 /* ButtonIconView.swift */,
+				1611DB5A2A07F62800CB0147 /* AppIcon.swift */,
+			);
+			path = DesignTokens;
+			sourceTree = "<group>";
+		};
+		1611DB922B1A200100CB0147 /* Disclosure */ = {
+			isa = PBXGroup;
+			children = (
+				1611DB4C2A07F0DF00CB0147 /* DisclosureLibrary.swift */,
+				1611DB582A07F30800CB0147 /* DisclosureButton.swift */,
+			);
+			path = Disclosure;
+			sourceTree = "<group>";
+		};
+		1611DB932B1A200100CB0147 /* Composition */ = {
+			isa = PBXGroup;
+			children = (
+				1611DBA82B1A300100CB0147 /* CompositionButtonContent.swift */,
+				1611DB8F2B1A200100CB0147 /* CompositionLibrary.swift */,
+				1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */,
+				1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */,
+				1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */,
+			);
+			path = Composition;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1611DB462A07F0DF00CB0147 /* DesignSystemWar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1611DB552A07F0E000CB0147 /* Build configuration list for PBXNativeTarget "DesignSystemWar" */;
+			buildPhases = (
+				1611DB432A07F0DF00CB0147 /* Sources */,
+				1611DB442A07F0DF00CB0147 /* Frameworks */,
+				1611DB452A07F0DF00CB0147 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DesignSystemWar;
+			productName = DesignSystem;
+			productReference = 1611DB472A07F0DF00CB0147 /* DesignSystemWar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1611DB3F2A07F0DF00CB0147 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1611DB462A07F0DF00CB0147 = {
+						CreatedOnToolsVersion = 14.3;
+					};
+				};
+			};
+			buildConfigurationList = 1611DB422A07F0DF00CB0147 /* Build configuration list for PBXProject "DesignSystemWar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1611DB3E2A07F0DF00CB0147;
+			productRefGroup = 1611DB482A07F0DF00CB0147 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1611DB462A07F0DF00CB0147 /* DesignSystemWar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1611DB452A07F0DF00CB0147 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1611DB522A07F0E000CB0147 /* Preview Assets.xcassets in Resources */,
+				1611DB4F2A07F0E000CB0147 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1611DB432A07F0DF00CB0147 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1611DB4D2A07F0DF00CB0147 /* DisclosureLibrary.swift in Sources */,
+				1611DB8E2B1A200100CB0147 /* CompositionLibrary.swift in Sources */,
+				1611DBA72B1A300100CB0147 /* CompositionButtonContent.swift in Sources */,
+				1611DB902B1A200100CB0147 /* CompositionFilledButtonStyle.swift in Sources */,
+				1611DBA32B1A300100CB0147 /* CompositionBorderedButtonStyle.swift in Sources */,
+				1611DBA52B1A300100CB0147 /* CompositionTextButtonStyle.swift in Sources */,
+				1611DB7C2B1A000100CB0147 /* ButtonTokens.swift in Sources */,
+				1611DB8A2B1A200100CB0147 /* ButtonViewStyling.swift in Sources */,
+				1611DB8C2B1A200100CB0147 /* ButtonIconView.swift in Sources */,
+				1611DB4B2A07F0DF00CB0147 /* DesignSystemWarApp.swift in Sources */,
+				1611DB5B2A07F62800CB0147 /* AppIcon.swift in Sources */,
+				1611DB592A07F30800CB0147 /* DisclosureButton.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1611DB532A07F0E000CB0147 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1611DB542A07F0E000CB0147 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1611DB562A07F0E000CB0147 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"DesignSystemWar/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jacobstechtavern.DesignSystemWar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1611DB572A07F0E000CB0147 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"DesignSystemWar/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jacobstechtavern.DesignSystemWar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1611DB422A07F0DF00CB0147 /* Build configuration list for PBXProject "DesignSystemWar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1611DB532A07F0E000CB0147 /* Debug */,
+				1611DB542A07F0E000CB0147 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1611DB552A07F0E000CB0147 /* Build configuration list for PBXNativeTarget "DesignSystemWar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1611DB562A07F0E000CB0147 /* Debug */,
+				1611DB572A07F0E000CB0147 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1611DB3F2A07F0DF00CB0147 /* Project object */;
+}
