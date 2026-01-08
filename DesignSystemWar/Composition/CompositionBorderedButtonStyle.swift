@@ -29,7 +29,7 @@ struct CompositionBorderedButtonStyle: ButtonStyle {
     }
 
     func makeBody(configuration: Configuration) -> some View {
-        CompositionButtonContent(label: configuration.label, size: size, icon: icon)
+        ButtonLabelContent(label: configuration.label, size: size, icon: icon)
             .foregroundColor(color.mainColor)
             .frame(height: size.height)
             .buttonBorder(borderColor: color.mainColor, size: size)

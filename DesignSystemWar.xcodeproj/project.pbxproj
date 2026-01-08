@@ -20,7 +20,7 @@
 		1611DB902B1A200100CB0147 /* CompositionFilledButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */; };
 		1611DBA32B1A300100CB0147 /* CompositionBorderedButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */; };
 		1611DBA52B1A300100CB0147 /* CompositionTextButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */; };
-		1611DBA72B1A300100CB0147 /* CompositionButtonContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA82B1A300100CB0147 /* CompositionButtonContent.swift */; };
+		1611DBA72B1A300100CB0147 /* ButtonLabelContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA82B1A300100CB0147 /* ButtonLabelContent.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -38,7 +38,7 @@
 		1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionFilledButtonStyle.swift; sourceTree = "<group>"; };
 		1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionBorderedButtonStyle.swift; sourceTree = "<group>"; };
 		1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionTextButtonStyle.swift; sourceTree = "<group>"; };
-		1611DBA82B1A300100CB0147 /* CompositionButtonContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionButtonContent.swift; sourceTree = "<group>"; };
+		1611DBA82B1A300100CB0147 /* ButtonLabelContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonLabelContent.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -93,6 +93,7 @@
 			isa = PBXGroup;
 			children = (
 				1611DB7D2B1A000100CB0147 /* ButtonTokens.swift */,
+				1611DBA82B1A300100CB0147 /* ButtonLabelContent.swift */,
 				1611DB8B2B1A200100CB0147 /* ButtonViewStyling.swift */,
 				1611DB8D2B1A200100CB0147 /* ButtonIconView.swift */,
 				1611DB5A2A07F62800CB0147 /* AppIcon.swift */,
@@ -112,7 +113,6 @@
 		1611DB932B1A200100CB0147 /* Composition */ = {
 			isa = PBXGroup;
 			children = (
-				1611DBA82B1A300100CB0147 /* CompositionButtonContent.swift */,
 				1611DB8F2B1A200100CB0147 /* CompositionLibrary.swift */,
 				1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */,
 				1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */,
@@ -193,7 +193,7 @@
 			files = (
 				1611DB4D2A07F0DF00CB0147 /* DisclosureLibrary.swift in Sources */,
 				1611DB8E2B1A200100CB0147 /* CompositionLibrary.swift in Sources */,
-				1611DBA72B1A300100CB0147 /* CompositionButtonContent.swift in Sources */,
+				1611DBA72B1A300100CB0147 /* ButtonLabelContent.swift in Sources */,
 				1611DB902B1A200100CB0147 /* CompositionFilledButtonStyle.swift in Sources */,
 				1611DBA32B1A300100CB0147 /* CompositionBorderedButtonStyle.swift in Sources */,
 				1611DBA52B1A300100CB0147 /* CompositionTextButtonStyle.swift in Sources */,

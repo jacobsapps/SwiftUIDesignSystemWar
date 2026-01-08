@@ -16,7 +16,7 @@ struct DisclosureButton: View {
     private let color: ButtonColor
     private let size: ButtonSize
     private let icon: ButtonIcon?
-    private let title: String
+    private let label: AnyView
     private let action: () -> Void
 
     @Environment(\.isEnabled) private var isEnabled
@@ -41,7 +41,29 @@ struct DisclosureButton: View {
         self.color = color
         self.size = size
         self.icon = icon
-        self.title = title
+        self.label = AnyView(Text(title))
+        self.action = action
+    }
+
+    /// Creates a design-system button with a custom label view.
+    /// - Parameters:
+    ///   - variant: Visual style for fill, border, or text-only.
+    ///   - color: Semantic color for the button surface.
+    ///   - size: Height and icon scale for the button.
+    ///   - icon: Optional leading or trailing icon.
+    ///   - label: Custom view used as the button label.
+    ///   - action: Action performed on tap.
+    init(variant: ButtonVariant = .filled,
+         color: ButtonColor = .default,
+         size: ButtonSize = .large,
+         icon: ButtonIcon? = nil,
+         @ViewBuilder label: () -> some View,
+         action: @escaping () -> Void) {
+        self.variant = variant
+        self.color = color
+        self.size = size
+        self.icon = icon
+        self.label = AnyView(label())
         self.action = action
     }
 
@@ -88,18 +110,7 @@ struct DisclosureButton: View {
     }
 
     private var buttonContent: some View {
-        HStack(spacing: 16) {
-            if case .leading(let image) = icon {
-                ButtonIconView(image: image, size: size)
-            }
-
-            Text(title)
-                .applyButtonFont(for: size)
-
-            if case .trailing(let image) = icon {
-                ButtonIconView(image: image, size: size)
-            }
-        }
+        ButtonLabelContent(label: label, size: size, icon: icon)
     }
 }
 
@@ -159,6 +170,23 @@ struct DisclosureButton: View {
             }
         }
     }
+    .padding()
+    .background(Color(.secondarySystemBackground))
+}
+
+#Preview("Disclosure Custom Label") {
+    DisclosureButton(variant: .bordered,
+                     color: .accent,
+                     size: .large,
+                     icon: .leading(.AppIcon.sparkles),
+                     label: {
+        HStack(spacing: 6) {
+            Text("Custom")
+            Text("Label")
+                .bold()
+        }
+    },
+                     action: {})
     .padding()
     .background(Color(.secondarySystemBackground))
 }
