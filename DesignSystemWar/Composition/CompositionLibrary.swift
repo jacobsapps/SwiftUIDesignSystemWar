@@ -22,8 +22,8 @@ struct CompositionLibrary: View {
         }
     }
 
-    private var buttons: [CompositionButtonRow] {
-        var results: [CompositionButtonRow] = []
+    private var buttons: [AnyView] {
+        var results: [AnyView] = []
         var iconIndex = 0
 
         for variant in ButtonVariant.allCases {
@@ -35,31 +35,38 @@ struct CompositionLibrary: View {
                     iconIndex += 1
 
                     results.append(
-                        CompositionButtonRow(variant: variant,
-                                             color: color,
-                                             size: size,
-                                             icon: .leading(leadingIcon),
-                                             title: "\(variant.label) \(color.label) \(size.label) Leading")
+                        AnyView(
+                            CompositionButtonRow(variant: variant,
+                                                 color: color,
+                                                 size: size,
+                                                 icon: .leading(leadingIcon),
+                                                 title: "\(variant.label) \(color.label) \(size.label) Leading")
+                        )
                     )
 
                     results.append(
-                        CompositionButtonRow(variant: variant,
-                                             color: color,
-                                             size: size,
-                                             title: "\(variant.label) \(color.label) \(size.label)")
+                        AnyView(
+                            CompositionButtonRow(variant: variant,
+                                                 color: color,
+                                                 size: size,
+                                                 title: "\(variant.label) \(color.label) \(size.label)")
+                        )
                     )
 
                     results.append(
-                        CompositionButtonRow(variant: variant,
-                                             color: color,
-                                             size: size,
-                                             icon: .trailing(trailingIcon),
-                                             title: "\(variant.label) \(color.label) \(size.label) Trailing")
+                        AnyView(
+                            CompositionButtonRow(variant: variant,
+                                                 color: color,
+                                                 size: size,
+                                                 icon: .trailing(trailingIcon),
+                                                 title: "\(variant.label) \(color.label) \(size.label) Trailing")
+                        )
                     )
                 }
             }
         }
 
+        results.append(contentsOf: circularGradientButtons)
         return results
     }
 
@@ -69,6 +76,17 @@ struct CompositionLibrary: View {
 
     private var sampleIcons: [Image] {
         Image.AppIcon.samples
+    }
+
+    private var circularGradientButtons: [AnyView] {
+        CircularGradientStyle.standardStyles.map { style in
+            AnyView(
+                Button(action: {}) {
+                    Image.AppIcon.camera
+                }
+                .buttonStyle(.compositionCircularGradient(style: style))
+            )
+        }
     }
 }
 

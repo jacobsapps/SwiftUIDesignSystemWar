@@ -22,8 +22,8 @@ struct DisclosureLibrary: View {
         }
     }
 
-    private var buttons: [DisclosureButton] {
-        var results: [DisclosureButton] = []
+    private var buttons: [AnyView] {
+        var results: [AnyView] = []
         var iconIndex = 0
 
         for variant in ButtonVariant.allCases {
@@ -35,34 +35,41 @@ struct DisclosureLibrary: View {
                     iconIndex += 1
 
                     results.append(
-                        DisclosureButton(variant: variant,
-                                         color: color,
-                                         size: size,
-                                         icon: .leading(leadingIcon),
-                                         title: "\(variant.label) \(color.label) \(size.label) Leading",
-                                         action: {})
+                        AnyView(
+                            DisclosureButton(variant: variant,
+                                             color: color,
+                                             size: size,
+                                             icon: .leading(leadingIcon),
+                                             title: "\(variant.label) \(color.label) \(size.label) Leading",
+                                             action: {})
+                        )
                     )
 
                     results.append(
-                        DisclosureButton(variant: variant,
-                                         color: color,
-                                         size: size,
-                                         title: "\(variant.label) \(color.label) \(size.label)",
-                                         action: {})
+                        AnyView(
+                            DisclosureButton(variant: variant,
+                                             color: color,
+                                             size: size,
+                                             title: "\(variant.label) \(color.label) \(size.label)",
+                                             action: {})
+                        )
                     )
 
                     results.append(
-                        DisclosureButton(variant: variant,
-                                         color: color,
-                                         size: size,
-                                         icon: .trailing(trailingIcon),
-                                         title: "\(variant.label) \(color.label) \(size.label) Trailing",
-                                         action: {})
+                        AnyView(
+                            DisclosureButton(variant: variant,
+                                             color: color,
+                                             size: size,
+                                             icon: .trailing(trailingIcon),
+                                             title: "\(variant.label) \(color.label) \(size.label) Trailing",
+                                             action: {})
+                        )
                     )
                 }
             }
         }
 
+        results.append(contentsOf: circularGradientButtons)
         return results
     }
 
@@ -72,6 +79,14 @@ struct DisclosureLibrary: View {
 
     private var sampleIcons: [Image] {
         Image.AppIcon.samples
+    }
+
+    private var circularGradientButtons: [AnyView] {
+        CircularGradientStyle.standardStyles.map { style in
+            AnyView(
+                DisclosureCircularButton(style: style, icon: .AppIcon.camera, action: {})
+            )
+        }
     }
 }
 

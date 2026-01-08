@@ -28,6 +28,8 @@ public extension Image {
         static let paperplane = Image(systemName: "paperplane.fill")
         /// Bell icon for notifications.
         static let bell = Image(systemName: "bell.fill")
+        /// Camera icon for capture actions.
+        static let camera = Image(systemName: "camera.fill")
         /// Flame icon for hot or destructive actions.
         static let flame = Image(systemName: "flame.fill")
 

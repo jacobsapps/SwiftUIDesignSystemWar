@@ -21,6 +21,11 @@
 		1611DBA32B1A300100CB0147 /* CompositionBorderedButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */; };
 		1611DBA52B1A300100CB0147 /* CompositionTextButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */; };
 		1611DBA72B1A300100CB0147 /* ButtonLabelContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBA82B1A300100CB0147 /* ButtonLabelContent.swift */; };
+		1611DBB42B1A400100CB0147 /* CircularGradientButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBB12B1A400100CB0147 /* CircularGradientButtonStyle.swift */; };
+		1611DBB52B1A400100CB0147 /* CompositionCircularButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBB22B1A400100CB0147 /* CompositionCircularButtonStyle.swift */; };
+		1611DBB62B1A400100CB0147 /* DisclosureCircularButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1611DBB32B1A400100CB0147 /* DisclosureCircularButton.swift */; };
+		C132A0C900364D20A29DEA3D /* CircularGradientButtonSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DEEAE05AD34C468C85E8BB /* CircularGradientButtonSurface.swift */; };
+		E38BE2E688CC4E15B4D4C21C /* CircularGradientStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181780B732E949519571E281 /* CircularGradientStyle.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,6 +44,11 @@
 		1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionBorderedButtonStyle.swift; sourceTree = "<group>"; };
 		1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionTextButtonStyle.swift; sourceTree = "<group>"; };
 		1611DBA82B1A300100CB0147 /* ButtonLabelContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonLabelContent.swift; sourceTree = "<group>"; };
+		1611DBB12B1A400100CB0147 /* CircularGradientButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularGradientButtonStyle.swift; sourceTree = "<group>"; };
+		1611DBB22B1A400100CB0147 /* CompositionCircularButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionCircularButtonStyle.swift; sourceTree = "<group>"; };
+		1611DBB32B1A400100CB0147 /* DisclosureCircularButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisclosureCircularButton.swift; sourceTree = "<group>"; };
+		181780B732E949519571E281 /* CircularGradientStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularGradientStyle.swift; sourceTree = "<group>"; };
+		77DEEAE05AD34C468C85E8BB /* CircularGradientButtonSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularGradientButtonSurface.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -96,6 +106,8 @@
 				1611DBA82B1A300100CB0147 /* ButtonLabelContent.swift */,
 				1611DB8B2B1A200100CB0147 /* ButtonViewStyling.swift */,
 				1611DB8D2B1A200100CB0147 /* ButtonIconView.swift */,
+				77DEEAE05AD34C468C85E8BB /* CircularGradientButtonSurface.swift */,
+				181780B732E949519571E281 /* CircularGradientStyle.swift */,
 				1611DB5A2A07F62800CB0147 /* AppIcon.swift */,
 			);
 			path = DesignTokens;
@@ -106,6 +118,7 @@
 			children = (
 				1611DB4C2A07F0DF00CB0147 /* DisclosureLibrary.swift */,
 				1611DB582A07F30800CB0147 /* DisclosureButton.swift */,
+				1611DBB32B1A400100CB0147 /* DisclosureCircularButton.swift */,
 			);
 			path = Disclosure;
 			sourceTree = "<group>";
@@ -114,9 +127,11 @@
 			isa = PBXGroup;
 			children = (
 				1611DB8F2B1A200100CB0147 /* CompositionLibrary.swift */,
+				1611DBB12B1A400100CB0147 /* CircularGradientButtonStyle.swift */,
 				1611DB912B1A200100CB0147 /* CompositionFilledButtonStyle.swift */,
 				1611DBA42B1A300100CB0147 /* CompositionBorderedButtonStyle.swift */,
 				1611DBA62B1A300100CB0147 /* CompositionTextButtonStyle.swift */,
+				1611DBB22B1A400100CB0147 /* CompositionCircularButtonStyle.swift */,
 			);
 			path = Composition;
 			sourceTree = "<group>";
@@ -191,15 +206,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C132A0C900364D20A29DEA3D /* CircularGradientButtonSurface.swift in Sources */,
+				E38BE2E688CC4E15B4D4C21C /* CircularGradientStyle.swift in Sources */,
 				1611DB4D2A07F0DF00CB0147 /* DisclosureLibrary.swift in Sources */,
+				1611DBB62B1A400100CB0147 /* DisclosureCircularButton.swift in Sources */,
 				1611DB8E2B1A200100CB0147 /* CompositionLibrary.swift in Sources */,
 				1611DBA72B1A300100CB0147 /* ButtonLabelContent.swift in Sources */,
 				1611DB902B1A200100CB0147 /* CompositionFilledButtonStyle.swift in Sources */,
 				1611DBA32B1A300100CB0147 /* CompositionBorderedButtonStyle.swift in Sources */,
 				1611DBA52B1A300100CB0147 /* CompositionTextButtonStyle.swift in Sources */,
+				1611DBB52B1A400100CB0147 /* CompositionCircularButtonStyle.swift in Sources */,
 				1611DB7C2B1A000100CB0147 /* ButtonTokens.swift in Sources */,
 				1611DB8A2B1A200100CB0147 /* ButtonViewStyling.swift in Sources */,
 				1611DB8C2B1A200100CB0147 /* ButtonIconView.swift in Sources */,
+				1611DBB42B1A400100CB0147 /* CircularGradientButtonStyle.swift in Sources */,
 				1611DB4B2A07F0DF00CB0147 /* DesignSystemWarApp.swift in Sources */,
 				1611DB5B2A07F62800CB0147 /* AppIcon.swift in Sources */,
 				1611DB592A07F30800CB0147 /* DisclosureButton.swift in Sources */,
