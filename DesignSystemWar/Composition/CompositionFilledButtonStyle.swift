@@ -37,6 +37,16 @@ struct CompositionFilledButtonStyle: ButtonStyle {
     }
 }
 
+extension ButtonStyle where Self == CompositionFilledButtonStyle {
+    static func compositionFilled(
+        color: ButtonColor = .default,
+        size: ButtonSize = .large,
+        icon: ButtonIcon? = nil
+    ) -> CompositionFilledButtonStyle {
+        CompositionFilledButtonStyle(color: color, size: size, icon: icon)
+    }
+}
+
 #Preview("Composition Filled") {
     let sizes: [ButtonSize] = [.large, .small]
     let colors = ButtonColor.standardColors
@@ -46,10 +56,9 @@ struct CompositionFilledButtonStyle: ButtonStyle {
             ForEach(Array(sizes.enumerated()), id: \.offset) { _, size in
                 Button("\(color.label) \(size.label)", action: {})
                     .buttonStyle(
-                        CompositionFilledButtonStyle(color: color,
-                                                     size: size,
-                                                     icon: .leading(.AppIcon.bolt))
-                    )
+                        .compositionFilled(color: color,
+                                                    size: size,
+                                                    icon: .leading(.AppIcon.bolt)))
             }
         }
     }

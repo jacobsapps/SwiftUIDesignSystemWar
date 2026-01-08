@@ -100,25 +100,19 @@ private struct CompositionButtonRow: View {
         switch variant {
         case .filled:
             Button(title, action: {})
-                .buttonStyle(
-                    CompositionFilledButtonStyle(color: color,
-                                                 size: size,
-                                                 icon: icon)
-                )
+                .buttonStyle(.compositionFilled(color: color,
+                                                size: size,
+                                                icon: icon))
         case .bordered:
             Button(title, action: {})
-                .buttonStyle(
-                    CompositionBorderedButtonStyle(color: color,
-                                                   size: size,
-                                                   icon: icon)
-                )
+                .buttonStyle(.compositionBordered(color: color,
+                                                  size: size,
+                                                  icon: icon))
         case .text:
             Button(title, action: {})
-                .buttonStyle(
-                    CompositionTextButtonStyle(color: color,
-                                               size: size,
-                                               icon: icon)
-                )
+                .buttonStyle(.compositionText(color: color,
+                                              size: size,
+                                              icon: icon))
         }
     }
 }

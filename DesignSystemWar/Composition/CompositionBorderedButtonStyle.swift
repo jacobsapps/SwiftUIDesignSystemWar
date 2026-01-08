@@ -37,6 +37,16 @@ struct CompositionBorderedButtonStyle: ButtonStyle {
     }
 }
 
+extension ButtonStyle where Self == CompositionBorderedButtonStyle {
+    static func compositionBordered(
+        color: ButtonColor = .default,
+        size: ButtonSize = .large,
+        icon: ButtonIcon? = nil
+    ) -> CompositionBorderedButtonStyle {
+        CompositionBorderedButtonStyle(color: color, size: size, icon: icon)
+    }
+}
+
 #Preview("Composition Bordered") {
     let sizes: [ButtonSize] = [.large, .small]
     let colors = ButtonColor.standardColors
@@ -45,11 +55,9 @@ struct CompositionBorderedButtonStyle: ButtonStyle {
         ForEach(Array(colors.enumerated()), id: \.offset) { _, color in
             ForEach(Array(sizes.enumerated()), id: \.offset) { _, size in
                 Button("\(color.label) \(size.label)", action: {})
-                    .buttonStyle(
-                        CompositionBorderedButtonStyle(color: color,
-                                                       size: size,
-                                                       icon: .trailing(.AppIcon.bookmark))
-                    )
+                    .buttonStyle(.compositionBordered(color: color,
+                                                      size: size,
+                                                      icon: .trailing(.AppIcon.bookmark)))
             }
         }
     }
